@@ -1,0 +1,11 @@
+[project]
+name = "KvantCUDA"
+version = "0.1.0"
+standard = "23"
+
+[sources]
+files = [
+  "src/main.c",
+]
+
+[dependencies]

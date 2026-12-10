@@ -1,0 +1,15 @@
+build/
+publish/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.a
+*.so
+*.exe
+.idea/
+.vscode/
+.DS_Store
+AGENTS.md
+external/
