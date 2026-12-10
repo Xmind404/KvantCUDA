@@ -1,15 +1,46 @@
+# Build & CMake artifacts
 build/
 publish/
 cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
 compile_commands.json
+Testing/
+
+# Frankenstein managed dependencies
+external/
+
+# Compiled objects, libraries, executables, and CUDA artifacts
 *.o
+*.obj
 *.a
+*.lib
 *.so
+*.so.*
+*.dll
+*.dylib
 *.exe
+*.out
+*.pdb
+*.exp
+*.ilk
+*.ptx
+*.cubin
+*.fatbin
+
+# Model weights and large binary test payloads
+*.gguf
+*.bin
+*.safetensors
+
+# IDE, caches, OS files, and logs
 .idea/
 .vscode/
+.cache/
 .DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Local agent instructions
 AGENTS.md
-external/
